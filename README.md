@@ -1,6 +1,11 @@
 # 👋 Hi, I'm Humberto Moura ([humbertomoura](https://github.com/humbertomoura))
 
-**Research Scientist \& Professor** working at the intersection of **deep learning** and **distributed/edge systems** applied to **healthcare**. PhD in Applied Computing, IEEE Senior Member. I design and build privacy-preserving AI systems for clinical environments — from architecture to running code.
+**Research Scientist \& Professor** working at the intersection of **deep learning** and **distributed/edge systems** applied to **healthcare**. PhD in Applied Computing, IEEE Senior Member. I design and build privacy-preserving AI systems for clinical environments — from architecture to running code. My broader work connects AI engineering, machine learning, system design and software engineering.
+
+
+![Humberto Moura — official wordmark](assets/hm-wordmark.svg)
+
+*Computer Science. Real Impact.*
 
 ---
 ## 📖 My books
@@ -19,12 +24,12 @@
 
 ## 📚 Tech Stack
 
-* **Languages:** Python, JavaScript, Java, C#,
+* **Languages:** Python, JavaScript, TypeScript, Java, C#
 * **AI / ML:** TensorFlow, PyTorch, LangChain, Hugging Face
 * **LLM Serving:** Ollama, vLLM, Llama 3.1 (AWQ), local-first deployments
 * **Data / RAG:** Weaviate, ChromaDB, Mirth Connect (FHIR R4)
 * **Backend \& Infra:** FastAPI, Docker, NVIDIA GPU, Grafana
-* **Frontend:** React, Next.js
+* **Frontend:** React, Next.js, React Native
 * **Cloud:** Microsoft Azure (AI Engineer), edge/fog architectures, AWS Educator
 
 ---
@@ -38,7 +43,7 @@ My published work (IEEE Access) focuses on **privacy-preserving distributed arch
 * Vaccination data architecture and privacy-preserving healthcare pipelines
 
 
-[See on **Google Scholar**](https://scholar.google.com/citations?user=BNcrU1wAAAAJ)
+[See on **Google Scholar**](https://scholar.google.com/citations?user=BNcrU1wAAAAJ) · [ORCID](https://orcid.org/0000-0003-0691-3663)
 
 🏆 Two Brazilian Ministry of Education (MEC) innovation awards.
 
@@ -56,10 +61,13 @@ I publish on **generative AI for business and clinical applications**, including
 
 ## 📫 Connect with Me
 
+* 🌐 [Website](https://humbertomoura.com.br/en)
+* ▶️ [YouTube](https://www.youtube.com/@humbertomoura)
+* 📚 [Books](https://linktr.ee/humbertomoura)
 * 💼 [LinkedIn](https://www.linkedin.com/in/humbertomoura)
 * ✍️ [Medium](https://medium.com/@humbertomoura)
 * 📷 [Instagram](https://www.instagram.com/humberto.moura)
-* ❌ [X](https://www.x.com/humbertomoura)
+* ❌ [X](https://x.com/humbertomoura)
 * 📧 [Email](mailto:humberto@humbertomoura.com.br)
 
 ---
