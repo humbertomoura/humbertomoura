@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Humberto Moura ([humbertomoura](https://github.com/humbertomoura))
 
-**Research Scientist \& Professor** working at the intersection of **deep learning** and **distributed/edge systems** applied to **healthcare**. PhD in Applied Computing, IEEE Senior Member. I design and build privacy-preserving AI systems for clinical environments — from architecture to running code. My broader work connects AI engineering, machine learning, system design and software engineering.
+**Computer Science Professor, Researcher \& Software Engineer** working at the intersection of **deep learning** and **distributed/edge systems** applied to **healthcare**. PhD in Applied Computing, IEEE Senior Member. I design and build privacy-preserving AI systems for clinical environments — from architecture to running code. My broader work connects **Applied AI, System Design, Software Engineering and Tech Business**, from scientific foundations to real-world impact.
 
 
 ![Humberto Moura — official wordmark](assets/hm-wordmark.svg)
@@ -51,11 +51,12 @@ My published work (IEEE Access) focuses on **privacy-preserving distributed arch
 
 ## 📝 Writing \& Thought Leadership
 
-I publish on **generative AI for business and clinical applications**, including:
+I write about applied AI, system design, software engineering and tech business, including:
 
 * Applying generative AI to real-world business problems
 * Local/on-premises LLM deployment for regulated environments
 * Deep learning and distributed systems in healthcare.
+* Scalable software architectures, technology products, innovation and business models.
 
 ---
 
